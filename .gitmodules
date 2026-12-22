@@ -1,0 +1,9 @@
+[submodule "apps/qtplant"]
+	path = apps/qtplant
+	url = https://github.com/quanttide/qtplant.git
+[submodule "apps/qtcloud-plant"]
+	path = apps/qtcloud-plant
+	url = https://github.com/quanttide/qtcloud-plant.git
+[submodule "data/profile"]
+	path = data/profile
+	url = https://github.com/quanttide/quanttide-profile-of-manufacturing-management.git
